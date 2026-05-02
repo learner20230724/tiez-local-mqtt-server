@@ -1,0 +1,16 @@
+{
+  "name": "tiez-local-mqtt-server",
+  "version": "1.0.0",
+  "description": "TieZ 局域网 MQTT 服务器，用于手机与电脑剪贴板实时同步",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["tiez", "mqtt", "clipboard", "sync", "lan"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "aedes": "^0.50.0",
+    "ws": "^8.16.0"
+  }
+}
